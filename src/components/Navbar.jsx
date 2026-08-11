@@ -18,6 +18,7 @@ const navLinks = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+  const [pendingScroll, setPendingScroll] = useState(null)
   const activeId = useScrollSpy(navLinks.map((link) => link.id))
 
   useEffect(() => {
@@ -37,6 +38,32 @@ export default function Navbar() {
 
   const closeMenu = () => setMenuOpen(false)
 
+  const scrollToSection = (event, id) => {
+    event.preventDefault()
+    if (menuOpen) {
+      setPendingScroll(id)
+      closeMenu()
+      return
+    }
+    const target = document.getElementById(id)
+    if (!target) return
+    window.scrollTo({
+      top: target.getBoundingClientRect().top + window.scrollY - 80,
+      behavior: 'smooth',
+    })
+  }
+
+  const handleMenuExit = () => {
+    if (!pendingScroll) return
+    const target = document.getElementById(pendingScroll)
+    setPendingScroll(null)
+    if (!target) return
+    window.scrollTo({
+      top: target.getBoundingClientRect().top + window.scrollY - 80,
+      behavior: 'smooth',
+    })
+  }
+
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
@@ -48,7 +75,7 @@ export default function Navbar() {
       <nav className="container-portfolio flex h-16 items-center justify-between" aria-label="Main navigation">
         <a
           href="#home"
-          onClick={closeMenu}
+          onClick={(event) => scrollToSection(event, 'home')}
           className="flex items-center gap-2 text-lg font-bold text-slate-900 dark:text-white"
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white">
@@ -64,17 +91,18 @@ export default function Navbar() {
           <ul className="hidden items-center gap-1 lg:flex">
             {navLinks.map((link) => (
               <li key={link.id}>
-                <a
-                  href={`#${link.id}`}
-                  aria-current={activeId === link.id ? 'true' : undefined}
-                  className={`inline-flex items-center rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                    activeId === link.id
-                      ? 'text-indigo-600 dark:text-indigo-400'
-                      : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
-                  }`}
-                >
-                  {link.label}
-                </a>
+          <a
+            href={`#${link.id}`}
+            onClick={(event) => scrollToSection(event, link.id)}
+            aria-current={activeId === link.id ? 'true' : undefined}
+            className={`inline-flex items-center rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+              activeId === link.id
+                ? 'text-indigo-600 dark:text-indigo-400'
+                : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
+            }`}
+          >
+            {link.label}
+          </a>
               </li>
             ))}
           </ul>
@@ -94,7 +122,7 @@ export default function Navbar() {
         </div>
       </nav>
 
-      <AnimatePresence>
+      <AnimatePresence onExitComplete={handleMenuExit}>
         {menuOpen && (
           <motion.div
             id="mobile-menu"
@@ -109,7 +137,7 @@ export default function Navbar() {
                 <li key={link.id}>
                   <a
                     href={`#${link.id}`}
-                    onClick={closeMenu}
+                    onClick={(event) => scrollToSection(event, link.id)}
                     aria-current={activeId === link.id ? 'true' : undefined}
                     className={`flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-medium transition-colors ${
                       activeId === link.id
