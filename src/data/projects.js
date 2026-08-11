@@ -43,7 +43,7 @@ export const projects = [
       'Responsive UI',
     ],
     role: '',
-    github: 'https://github.com/your-username/qr-asset-tracking-system',
+    github: '',
     demo: 'https://caths-ams-mobile.web.app/login',
     image: cathsPreview,
     preview: 'qrcode',
