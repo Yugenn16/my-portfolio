@@ -15,7 +15,7 @@ import {
   SiXampp,
 } from 'react-icons/si'
 import { site } from '../config'
-import profilePhoto from '../assets/profile.jpg'
+import profilePhoto from '../assets/profile.JPG'
 
 const techBadges = [
   { label: 'React', Icon: SiReact, color: '#61DAFB', position: 'left-[98%] top-1/2' },
