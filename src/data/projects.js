@@ -77,10 +77,10 @@ export const projects = [
   },
   {
     id: 'lakad3',
-    name: 'LAKAD 3',
+    name: 'LAKAD 3: Discover Central Luzon',
     category: 'Website Landing Page',
     shortDescription:
-      'A website landing page for LAKAD 3: Discover Central Luzon, designed to introduce the event and its mission.',
+      'A website landing page for Discovering Central Luzon, designed to introduce the destinations and foods.',
     description:
       'LAKAD 3 is a website landing page I built to showcase the event and its purpose. It presents the event in an approachable way, helping visitors learn what it is about and find everything about the destinations here in Central Luzon.',
     problem:
