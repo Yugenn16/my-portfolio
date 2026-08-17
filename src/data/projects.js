@@ -56,7 +56,7 @@ export const projects = [
     shortDescription:
       'A web landing page concept focused on trending interactive digital technology.',
     description:
-      'Gears is a web landing page centered on trending techonologies. It provides an approachable space where users can find different news for trending technologies.',
+      'Gears is a web landing page centered on trending technologies. It provides an approachable space where users can find different news for trending technologies.',
     problem:
       'Keeping up with the rapid evolution of technology can be challenging, as new gadgets, innovations, and breakthroughs are constantly emerging. People need an accessible platform where they can discover technology trends, products, and important industry news in one place.',
     solution:
@@ -80,9 +80,9 @@ export const projects = [
     name: 'LAKAD 3',
     category: 'Website Landing Page',
     shortDescription:
-      'A website landing page for LAKAD 3, designed to introduce the event and its mission.',
+      'A website landing page for LAKAD 3: Discover Central Luzon, designed to introduce the event and its mission.',
     description:
-      'LAKAD 3 is a website landing page I built to showcase the event and its purpose. It presents the event in an approachable way, helping visitors learn what it is about and find everything they need at a glance.',
+      'LAKAD 3 is a website landing page I built to showcase the event and its purpose. It presents the event in an approachable way, helping visitors learn what it is about and find everything about the destinations here in Central Luzon.',
     problem:
       'Events often lack a clear online presence, making it hard for people to learn about them, understand their purpose, and find relevant details quickly.',
     solution:

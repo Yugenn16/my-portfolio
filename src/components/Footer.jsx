@@ -24,7 +24,7 @@ export default function Footer() {
       <div className="container-portfolio py-12">
         <div className="flex flex-col items-center gap-8 text-center">
           <a href="#home" className="flex items-center gap-2 text-lg font-bold text-slate-900 dark:text-white">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-indigo-600 to-violet-600 text-white">
               <Code2 className="h-5 w-5" aria-hidden="true" />
             </span>
             {site.name}
