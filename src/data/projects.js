@@ -1,5 +1,6 @@
 import cathsPreview from './image/caths.png'
 import gearsPreview from './image/gears.png'
+import lakad3Preview from './image/lakad3.png'
 export const projectCategories = ['All', 'Web App', 'Mobile App', 'Website Landing Page']
 
 // Project photo options:
@@ -73,5 +74,30 @@ export const projects = [
     demo: 'https://finalswma3cwebdevkosa.netlify.app',
     image: gearsPreview,
     preview: 'gears',
+  },
+  {
+    id: 'lakad3',
+    name: 'LAKAD 3',
+    category: 'Website Landing Page',
+    shortDescription:
+      'A website landing page for LAKAD 3, designed to introduce the event and its mission.',
+    description:
+      'LAKAD 3 is a website landing page I built to showcase the event and its purpose. It presents the event in an approachable way, helping visitors learn what it is about and find everything they need at a glance.',
+    problem:
+      'Events often lack a clear online presence, making it hard for people to learn about them, understand their purpose, and find relevant details quickly.',
+    solution:
+      'The LAKAD 3 landing page gives the event a dedicated online space that explains its story and purpose through a clean, responsive design that works on any device.',
+    features: [
+      'Event overview and introduction',
+      'Purpose and mission section',
+      'Responsive design across devices',
+      'Modern landing page layout',
+    ],
+    technologies: ['React', 'Vite', 'Tailwind CSS', 'Bootstrap', 'Node.js', 'HTML', 'JavaScript'],
+    role: 'Front-end developer — designed and built the landing page.',
+    github: '',
+    demo: 'https://lakad3.netlify.app/',
+    image: lakad3Preview,
+    preview: 'qrcode',
   },
 ]

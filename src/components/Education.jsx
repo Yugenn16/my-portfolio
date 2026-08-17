@@ -28,7 +28,7 @@ export default function Education() {
           className="mx-auto max-w-3xl"
         >
           <div className="card overflow-hidden">
-            <div className="flex items-center gap-4 bg-gradient-to-r from-indigo-600 to-violet-600 px-6 py-6 text-white sm:px-8">
+            <div className="flex items-center gap-4 bg-linear-to-r from-indigo-600 to-violet-600 px-6 py-6 text-white sm:px-8">
               <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 backdrop-blur-sm">
                 <GraduationCap className="h-7 w-7" aria-hidden="true" />
               </span>
