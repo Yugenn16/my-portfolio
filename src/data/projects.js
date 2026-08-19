@@ -1,6 +1,7 @@
 import cathsPreview from './image/caths.png'
 import gearsPreview from './image/gears.png'
 import lakad3Preview from './image/lakad3.png'
+import thriftPreview from './image/thrift.png'
 export const projectCategories = ['All', 'Web App', 'Mobile App', 'Website Landing Page']
 
 // Project photo options:
@@ -98,6 +99,32 @@ export const projects = [
     github: '',
     demo: 'https://lakad3.netlify.app/',
     image: lakad3Preview,
+    preview: 'qrcode',
+  },
+  {
+    id: 'tara-na-thrift',
+    name: 'Tara na Thrift',
+    category: 'Web App',
+    shortDescription:
+      'An online thrift store that showcases curated second-hand finds, letting customers browse available pieces and order through Facebook.',
+    description:
+      'Tara na Thrift is an online thrift store platform that brings curated, affordable pre-loved pieces to customers. The site presents available items in a clean, browsable catalog, and every piece can be ordered directly by messaging the shop on Facebook — keeping the buying experience simple and personal.',
+    problem:
+      'Thrift shops usually sell through social media posts that quickly get buried, making it hard for customers to browse what is currently available and for the shop to present its pieces in an organized way.',
+    solution:
+      'Tara na Thrift gives the shop a dedicated online catalog where pieces are showcased clearly and consistently. Customers can browse what is available at any time and place an order with a quick Facebook message, closing the gap between discovery and purchase.',
+    features: [
+      'Curated thrift item catalog',
+      'Available pieces showcase',
+      'Facebook direct ordering',
+      'Responsive design across devices',
+      'Clean, approachable storefront',
+    ],
+    technologies: ['React', 'Vite', 'Firebase', 'JavaScript', 'Responsive UI'],
+    role: '',
+    github: '',
+    demo: 'https://tarana-thrift.web.app/',
+    image: thriftPreview,
     preview: 'qrcode',
   },
 ]
